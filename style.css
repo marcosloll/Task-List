@@ -1,0 +1,188 @@
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+body {
+  background-color: #0F172A;
+  color: #F8FAFC;
+  font-family: 'Inter', sans-serif;
+  padding: 0 1rem;
+}
+
+main {
+  max-width: 600px;
+  margin: 5rem auto;
+  padding: 2rem;
+  background-color: #1E293B;
+  border-radius: 1rem;
+}
+
+h1 {
+  font-size: 2.25rem;
+  font-weight: 700;
+  text-align: center;
+  margin-bottom: 2rem;
+}
+
+label {
+  font-size: 0.9rem;
+  color: #CBD5E1;
+}
+
+.input-group {
+  display: flex;
+  gap: 0.5rem;
+  margin-top: 0.4rem;
+}
+
+.input-group input {
+  flex: 1;
+  padding: 0.65rem 0.85rem;
+  border: 1px solid transparent;
+  background-color: #0F172A;
+  color: #F8FAFC;
+  border-radius: 0.35rem;
+  font-family: inherit;
+  font-size: 0.95rem;
+}
+
+.input-group input:focus {
+  outline: 2px solid #2563EB;
+  outline-offset: 2px;
+}
+
+.input-group input::placeholder {
+  color: #64748B;
+  font-size: 0.9rem;
+  font-style: italic;
+}
+
+.btn {
+  background-color: #2563EB;
+  color: #F8FAFC;
+  border: none;
+  padding: 0.65rem 1.2rem;
+  border-radius: 0.35rem;
+  font-family: inherit;
+  font-weight: 600;
+  white-space: nowrap;
+  cursor: pointer;
+  transition: background-color 0.2s ease, transform 0.2s ease;
+}
+
+.btn:hover {
+  background-color: #1D4ED8;
+  transform: translateY(-1px);
+  box-shadow: 0 6px 14px rgba(0, 0, 0, 0.15);
+}
+
+.task-list {
+  list-style: none;
+  margin-top: 1.5rem;
+  display: flex;
+  flex-direction: column;
+  gap: 10px;
+}
+
+.task-list li {
+  background-color: #0F172A;
+  padding: 0.75rem;
+  border-radius: 0.5rem;
+  color: #F8FAFC;
+  display: flex;
+  align-items: center;
+  gap: 0.75rem;
+  cursor: pointer;
+  border: 1px solid transparent;
+  transition: background-color 0.2s ease, border-color 0.2s ease, transform 0.15s ease, opacity 0.2s ease;
+}
+
+.task-list li:hover {
+  background-color: #162032;
+  border-color: #334155;
+  transform: translateX(3px);
+}
+
+.task-list li:has(.done) {
+  background-color: rgba(15, 23, 42, 0.55);
+  border-color: rgba(51, 65, 85, 0.4);
+}
+
+.task-list input[type="checkbox"] {
+  width: 1.15rem;
+  height: 1.15rem;
+  accent-color: #2563EB;
+  cursor: pointer;
+  flex-shrink: 0;
+}
+
+.task-list li span {
+  flex: 1;
+  min-width: 0;
+  overflow-wrap: anywhere;
+  user-select: none;
+  transition: color 0.2s ease, opacity 0.2s ease;
+}
+
+.done {
+  text-decoration: line-through;
+  text-decoration-thickness: 1.5px;
+  color: #64748B;
+  opacity: 0.8;
+}
+
+.delete-btn {
+  margin-left: auto;
+  background-color: transparent;
+  color: #ef4444;
+  border: 1px solid #ef4444;
+  border-radius: 6px;
+  padding: 4px 10px;
+  font-family: inherit;
+  font-size: 0.85rem;
+  font-weight: 600;
+  cursor: pointer;
+  flex-shrink: 0;
+  transition: background-color 0.2s ease, color 0.2s ease, transform 0.1s ease;
+}
+
+.delete-btn:hover {
+  background-color: #ef4444;
+  color: #ffffff;
+}
+
+.delete-btn:active {
+  transform: scale(0.95);
+}
+
+.task-footer {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  margin-top: 1.25rem;
+  padding-top: 1rem;
+  border-top: 1px solid #334155;
+  font-size: 0.85rem;
+  color: #94A3B8;
+}
+
+.clear-btn {
+  background: transparent;
+  border: none;
+  color: #94A3B8;
+  font-family: inherit;
+  font-size: 0.85rem;
+  cursor: pointer;
+  transition: color 0.2s ease;
+}
+
+.clear-btn:hover {
+  color: #ef4444;
+  text-decoration: underline;
+}
+
+.hidden {
+  display: none;
+}

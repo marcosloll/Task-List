@@ -1,0 +1,33 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Task List</title>
+    <link rel="stylesheet" href="style.css" />
+    <link rel="preconnect" href="https://googleapis.com" />
+    <link rel="preconnect" href="https://gstatic.com" crossorigin />
+    <link
+      href="https://googleapis.com"
+      rel="stylesheet"
+    />
+    <script src="script.js" defer></script>
+  </head>
+  <body>
+    <main>
+      <h1>Task List</h1>
+      <label for="task">Enter a new task:</label>
+      <div class="input-group">
+        <input id="task" type="text" placeholder="Enter a new task" />
+        <button type="button" class="btn" id="add-task">Add Task</button>
+      </div>
+
+      <ul class="task-list"></ul>
+
+      <div class="task-footer" id="task-footer">
+        <span id="task-counter">0 tasks remaining</span>
+        <button type="button" class="clear-btn" id="clear-completed">Clear completed</button>
+      </div>
+    </main>
+  </body>
+</html>
